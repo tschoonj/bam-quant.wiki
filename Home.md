@@ -12,7 +12,7 @@ This will be explained in greater detail in the following sections
 
 The workflow followed by _app2_ is represented in the following figure:
 
-![BAM-QUANT flowchart part 1](../wiki/images/bam-quant-flowchart-part1.png)
+![BAM-QUANT flowchart part 1](images/bam-quant-flowchart-part1.png)
 
 It assumes that raw X-ray fluorescence data was recorded off a number of samples (S) and pure element standards (P) and subsequently stored in so-called SPE files. These files would then be fitted using AXIL in order to obtain the net-line intensities that will be saved in so-called ASR files. It it important to realize that the quality of the fit will to a large extent determine the accuracy of the eventual quantification results: errors made during the fit will propagate into the concentrations!
 
