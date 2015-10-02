@@ -12,7 +12,7 @@ This will be explained in greater detail in the following sections
 
 The workflow followed by _app2_ is represented in the following figure:
 
-![BAM-QUANT flowchart part 1](images/bam-quant-flowchart-part1.png)
+![BAM-QUANT flowchart part 1](wiki/images/bam-quant-flowchart-part1.png)
 
 It assumes that raw X-ray fluorescence data was recorded off a number of samples (S) and pure element standards (P) and subsequently stored in so-called SPE files. These files would then be fitted using AXIL in order to obtain the net-line intensities that will be saved in so-called ASR files. It it important to realize that the quality of the fit will to a large extent determine the accuracy of the eventual quantification results: errors made during the fit will propagate into the concentrations!
 
@@ -22,19 +22,19 @@ The next step is the preparation of XMI-MSIM input-file(s) that correspond to ea
 
 Next it is time to launch _app2_ from the command-line. You should get a window similar to the one in the next screenshot:
 
-![app2 introduction page](../wiki/images/app2-page-intro.png)
+![app2 introduction page](wiki/images/app2-page-intro.png)
 
 This is pretty boring so click the _Next_ button...
 
 You should get something like the following screenshot:
 
-![app2 select XMI-MSIM input-files](../wiki/images/app2-select-xmi-msim.png)
+![app2 select XMI-MSIM input-files](wiki/images/app2-select-xmi-msim.png)
 
 This page is used to select the XMI-MSIM input-file(s) you created to describe the experimental conditions. Clicking the small button in the center of the page will fire up a file chooser dialog to do exactly that.
 
 Adding files through the file chooser leads to the filenames being added to the list, along with their excitation energy. You will also notice that the number of pages in the wizard will increase, as pages will be added for the pure element data as well as for the the samples with unknown composition, and this for each excitation energy. In this example I am adding two files, which leads to the following situation:
 
-![app2 select XMI-MSIM input-files after](../wiki/images/app2-select-xmi-msim-after.png)
+![app2 select XMI-MSIM input-files after](wiki/images/app2-select-xmi-msim-after.png)
 
 Excitation files can be delete easily by selecting them in the list and clicking the Backspace button.
 
