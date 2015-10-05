@@ -98,7 +98,8 @@ This is shown in the following figure:
 
 ![BAM-QUANT flowchart part 2](wiki/images/bam-quant-flowchart-part2.png)
 
-It has the same options as the _xmimsim_ program has to offer, and one of its own: _--convergence-threshold=VAL_, which sets the convergence criterium for the relative difference between simulated and experimental RXIs.
+It has the same options as the _xmimsim_ program has to offer, and one of its own: _--convergence-threshold=VAL_, which sets the convergence criterium for the relative difference between simulated and experimental RXIs. The default value is 1%.
+
 Useful options from XMI-MSIM here are _--verbose_ for verbose output, _--enable-opencl_ for activating the OpenCL plug-in during the solid angle grid calculations.
 
 So in order to run _app3_, you will need to type in something like:
